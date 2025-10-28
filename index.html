@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Redirect</title>
+</head>
+<body>
+    <script>
+    var tracking_param = window.location.href.split('#')[1];
+    var srv_ip = "78.142.8.23";
+    if(!tracking_param){
+        alert("please set tracking params!");
+        }else{
+        document.location.href = 'http://'+srv_ip+'/'+tracking_param;
+        }
+    </script>
+</body>
+</html>
